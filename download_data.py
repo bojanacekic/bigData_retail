@@ -13,4 +13,4 @@ if __name__ == "__main__":
     if len(candidates) != 1:
         raise SystemExit(f"Expected one retail_store_inventory.csv in {folder}: {candidates}")
 
-    print("CSV za uvoz:", candidates[0].resolve())
+    print("CSV file for import:", candidates[0].resolve())
